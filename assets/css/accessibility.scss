@@ -23,6 +23,62 @@ body {
   outline: none;
 }
 
+// Banner: logo, then full name with tagline beneath, left to right
+.site-branding {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding: 1rem 0;
+}
+
+.site-logo {
+  display: block;
+  width: auto;
+  height: 4rem;
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.site-identity {
+  display: flex;
+  flex-direction: column;
+}
+
+// Override minima's floated, fixed-line-height title
+.site-title {
+  float: none;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.site-tagline {
+  margin: 0.25rem 0 0;
+  font-size: 1.15rem;
+  font-style: italic;
+}
+
+// Keep the menu below the banner rather than floated or overlaid on it
+.site-nav,
+.site-nav ul {
+  float: none;
+  position: static;
+}
+
+.site-nav {
+  line-height: 1.5;
+  padding-bottom: 0.75rem;
+  border: 0;
+  text-align: left;
+}
+
 // Navigation: remove default list bullets and indent
 .site-nav ul {
   list-style: none;
