@@ -65,7 +65,24 @@ body {
   font-style: italic;
 }
 
-// Keep the menu below the banner rather than floated or overlaid on it
+// Page width: wide enough for the menu column plus a readable content column
+.wrapper {
+  max-width: 70rem;
+}
+
+// Below the banner: main navigation on the left, page content on the right
+.site-body {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  column-gap: 2.5rem;
+  align-items: start;
+}
+
+.site-body .page-content {
+  max-width: 48rem;
+}
+
+// Override minima's floated / absolutely positioned header menu
 .site-nav,
 .site-nav ul {
   float: none;
@@ -74,9 +91,12 @@ body {
 
 .site-nav {
   line-height: 1.5;
-  padding-bottom: 0.75rem;
-  border: 0;
   text-align: left;
+  background: none;
+  border: 0;
+  border-right: 1px solid #e8e8e8;
+  border-radius: 0;
+  padding: 30px 1rem 30px 0; // top padding matches minima's .page-content
 }
 
 // Navigation: remove default list bullets and indent
@@ -84,6 +104,33 @@ body {
   list-style: none;
   padding: 0;
   margin: 0;
+}
+
+.site-nav li {
+  padding: 0.3rem 0;
+}
+
+// Narrow screens and high zoom: menu goes above the content, items wrap in rows
+@media (max-width: 48em) {
+  .site-body {
+    display: block;
+  }
+
+  .site-nav {
+    border-right: 0;
+    border-bottom: 1px solid #e8e8e8;
+    padding: 1rem 0;
+  }
+
+  .site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+  }
+
+  .site-nav li {
+    padding: 0;
+  }
 }
 
 // Navigation: current page indicator (no link, visually distinct)

@@ -26,22 +26,26 @@
   <body>
     {% include header.html %}
 
-    <main id="main-content" class="page-content wrapper" tabindex="-1">
-      {% include breadcrumbs.html %}
+    <div class="wrapper site-body">
+      {% include nav.html %}
 
-      <article class="post" aria-labelledby="page-title">
-        <header class="post-header">
-          <h1 class="post-title" id="page-title">{{ resolved_title | escape }}</h1>
-          {% if page.description %}
-            <p class="page-description">{{ page.description }}</p>
-          {% endif %}
-        </header>
+      <main id="main-content" class="page-content" tabindex="-1">
+        {% include breadcrumbs.html %}
 
-        <div class="post-content">
-          {{ content }}
-        </div>
-      </article>
-    </main>
+        <article class="post" aria-labelledby="page-title">
+          <header class="post-header">
+            <h1 class="post-title" id="page-title">{{ resolved_title | escape }}</h1>
+            {% if page.description %}
+              <p class="page-description">{{ page.description }}</p>
+            {% endif %}
+          </header>
+
+          <div class="post-content">
+            {{ content }}
+          </div>
+        </article>
+      </main>
+    </div>
 
     {% include footer.html %}
 
