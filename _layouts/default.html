@@ -34,8 +34,8 @@
 
         <article class="post" aria-labelledby="page-title">
           <header class="post-header">
-            <h1 class="post-title" id="page-title">{{ resolved_title | escape }}</h1>
-            {% if page.description %}
+            <h1 class="post-title" id="page-title">{{ page.heading | default: resolved_title | escape }}</h1>
+            {% if page.description and page.hide_description != true %}
               <p class="page-description">{{ page.description }}</p>
             {% endif %}
           </header>
@@ -52,8 +52,9 @@
     <script>
       // On page load, move screen reader focus to the first H2 in the page content,
       // so focus starts just below the nav rather than in an unpredictable location.
+      // A page can set `initial_focus: title` in its front matter to start at its H1 instead.
       document.addEventListener('DOMContentLoaded', function () {
-        var target = document.querySelector('.post-content h2');
+        var target = {% if page.initial_focus == "title" %}document.getElementById('page-title'){% else %}document.querySelector('.post-content h2'){% endif %};
         if (!target) target = document.getElementById('main-content');
         if (target) {
           target.setAttribute('tabindex', '-1');

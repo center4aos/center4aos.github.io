@@ -1,11 +1,13 @@
 ---
 layout: default
 title: CAOS Home
+nav_title: Home
+heading: Welcome to the Center for Accessibility and Open Source
 permalink: /
 description: The intersection of disability, accessibility, and open source.
+hide_description: true
+initial_focus: title
 ---
-
-## Welcome to the Center for Accessibility and Open Source
 
 Open-source accessibility is our primary mission: We support disability inclusion in open-source communities, and open-source assistive technologies of all kinds.
 
@@ -14,7 +16,7 @@ Open-source accessibility is our primary mission: We support disability inclusio
 
 ---
 
-### Updates from the CAOS Blog
+## Updates from the CAOS Blog
 
 {% if site.posts.size > 0 %}
 <ul>
@@ -32,7 +34,7 @@ Open-source accessibility is our primary mission: We support disability inclusio
 
 ---
 
-### Upcoming CAOS Events
+## Upcoming CAOS Events
 
 {% assign upcoming = site.events | where_exp: "event", "event.date >= site.time" | sort: "date" %}
 {% if upcoming.size > 0 %}
@@ -52,7 +54,7 @@ Open-source accessibility is our primary mission: We support disability inclusio
 
 ---
 
-### Stay Connected
+## Stay Connected
 
 Subscribe to CAOS News to receive updates on our work, events, and opportunities to get involved.
 
