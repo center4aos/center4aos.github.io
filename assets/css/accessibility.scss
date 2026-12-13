@@ -59,8 +59,10 @@ body {
   }
 }
 
+// Tagline centered beneath the full name
 .site-tagline {
   margin: 0.25rem 0 0;
+  text-align: center;
   font-size: 1.15rem;
   font-style: italic;
 }
