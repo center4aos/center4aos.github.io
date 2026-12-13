@@ -3,6 +3,15 @@
 
 @import "minima";
 
+// === CAOS brand palette ===
+// The brand guide pairs Dark Azure with either pastel, and Burnt Orange with
+// either pastel. Burnt Orange on Pastel Azure is only 4.50:1, so it is used
+// there for lines and borders, never for text.
+$caos-dark-azure:    #004D86; // 8.6:1 on the page background
+$caos-pastel-azure:  #DCF5FF;
+$caos-burnt-orange:  #BC4A00; // 5.0:1 on the page background
+$caos-pastel-yellow: #FFFBD3; // not used yet; kept for future notices or callouts
+
 // === Accessibility overrides ===
 
 // Ensure minimum 4.5:1 contrast ratio for body text
@@ -13,7 +22,7 @@ body {
 
 // Larger, clearly visible focus ring
 :focus-visible {
-  outline: 3px solid #005fcc;
+  outline: 3px solid $caos-burnt-orange;
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -21,6 +30,13 @@ body {
 // Remove outline only when not keyboard-navigating
 :focus:not(:focus-visible) {
   outline: none;
+}
+
+// Banner: Pastel Azure band with a Burnt Orange stripe along the top edge
+.site-header {
+  background-color: $caos-pastel-azure;
+  border-top: 5px solid $caos-burnt-orange;
+  border-bottom: 0;
 }
 
 // Banner: logo, then full name with tagline beneath, left to right
@@ -57,6 +73,12 @@ body {
   &:hover {
     text-decoration: underline;
   }
+}
+
+.site-title,
+.site-title:visited,
+.site-tagline {
+  color: $caos-dark-azure;
 }
 
 // Tagline centered beneath the full name
@@ -135,15 +157,16 @@ body {
   }
 }
 
-// Navigation: current page indicator (no link, visually distinct)
+// Navigation: current page indicator (no link, visually distinct).
+// Bold plus a bar on its left, so it never relies on the pastel background alone.
 .nav-current {
   font-weight: bold;
   text-decoration: none;
-  color: inherit;
-  border-bottom: 3px solid currentColor;
+  color: $caos-dark-azure;
+  border-left: 4px solid $caos-dark-azure;
   padding: 0.15rem 0.4rem;
-  background-color: rgba(0, 0, 0, 0.08);
-  border-radius: 3px;
+  background-color: $caos-pastel-azure;
+  border-radius: 0 3px 3px 0;
   cursor: default;
   pointer-events: none;
 }
@@ -190,7 +213,7 @@ body {
   left: 0;
   z-index: 9999;
   padding: 0.75rem 1.25rem;
-  background: #005fcc;
+  background: $caos-dark-azure;
   color: #fff;
   font-weight: bold;
   text-decoration: none;
@@ -202,10 +225,17 @@ body {
 
 // Headings: clear visual hierarchy
 h1 { font-size: 2rem; }
+.post-title { color: $caos-dark-azure; }
 h2 { font-size: 1.6rem; margin-top: 2rem; }
 h3 { font-size: 1.25rem; margin-top: 1.5rem; }
 
-// Links: underline always visible (don't rely on color alone)
+// Links: underline always visible (don't rely on color alone).
+// Dark Azure: the theme's default blue is only 4.1:1 on the background.
+a,
+a:visited {
+  color: $caos-dark-azure;
+}
+
 a {
   text-decoration: underline;
 
@@ -274,9 +304,26 @@ a {
   flex-shrink: 0;
 }
 
-// Footer
+// Quotes: Pastel Azure panel with a Burnt Orange bar. The theme's grey quote
+// text is only 3.9:1, so quotes use the body text color.
+blockquote {
+  color: $text-color;
+  background-color: $caos-pastel-azure;
+  border-left: 5px solid $caos-burnt-orange;
+  border-radius: 0 4px 4px 0;
+  padding: 0.75rem 1rem;
+  letter-spacing: normal;
+}
+
+// Footer: Pastel Azure band matching the banner. The theme's grey footer text
+// is only 3.9:1, so the footer uses the body text color.
 .site-footer {
   margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 2px solid;
+  padding: 1.5rem 0;
+  border-top: 0;
+  background-color: $caos-pastel-azure;
+}
+
+.footer-col-wrapper {
+  color: $text-color;
 }
