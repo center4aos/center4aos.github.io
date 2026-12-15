@@ -32,6 +32,13 @@ body {
   outline: none;
 }
 
+// No ring on the heading the page-load script focuses for screen readers.
+// It is not an interactive control, and sighted visitors read the ring as a
+// stray highlight (issue #61). Tabbable controls keep the ring above.
+.initial-focus:focus {
+  outline: none;
+}
+
 // Banner: Pastel Azure band with a Burnt Orange stripe along the top edge
 .site-header {
   background-color: $caos-pastel-azure;

@@ -58,6 +58,8 @@
         if (!target) target = document.getElementById('main-content');
         if (target) {
           target.setAttribute('tabindex', '-1');
+          // Marks the script-focused element so CSS can hide its ring (issue #61).
+          target.classList.add('initial-focus');
           target.focus();
         }
       });

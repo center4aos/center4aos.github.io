@@ -2,10 +2,9 @@
 layout: default
 title: Contact CAOS
 permalink: /contact/
-description: Get in touch and get involved with CAOS.
+description: Get in touch and get involved.
+initial_focus: title
 ---
-
-## Contact Us
 
 We welcome your questions, ideas, and contributions. Fill out the form below or reach us directly.
 
@@ -91,7 +90,7 @@ We welcome your questions, ideas, and contributions. Fill out the form below or 
 
 ---
 
-### Newsletter
+## Newsletter
 
 Stay up to date with CAOS news, events, and opportunities by subscribing to CAOS News.
 
@@ -107,7 +106,7 @@ Stay up to date with CAOS news, events, and opportunities by subscribing to CAOS
 
 ---
 
-### Our SnailMail Address
+## Our SnailMail Address
 
 It might take a while to get to us, but you can send stuff to:
 
