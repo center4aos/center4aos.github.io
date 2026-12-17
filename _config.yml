@@ -73,6 +73,7 @@ exclude:
   - Gemfile.lock
   - "CAOS Site Requirements.md"
   - README.md
+  - CLAUDE.md
   - LICENSE
   - LICENSE-CONTENT
   - node_modules
