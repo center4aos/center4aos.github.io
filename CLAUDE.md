@@ -46,11 +46,23 @@ than continuing to guess.
   accessibility-tree snapshots, screenshots), and **Reference**.
 - **Reference** cites a section of `CAOS Site Requirements.md` only if that
   section really exists. Otherwise it cites the issue.
-- **No "🤖 Generated with Claude Code" line in PR bodies.** Keep the
-  `Co-Authored-By` trailer on commits.
+- **AI attribution goes in one place only: the end of each PR description.**
+  End every PR body with a horizontal rule and the line
+  `Co-created with Claude`. Nothing else: no `Co-Authored-By` trailer on
+  commits, no "Generated with Claude Code" line, and no attribution in issues
+  or comments. This applies to every center4aos repo. Earlier commits and PRs
+  keep whatever they already have; don't rewrite them.
 - `gh pr edit` fails here with a Projects (classic) deprecation error. Edit PR
   bodies with
   `gh api -X PATCH repos/center4aos/center4aos.github.io/pulls/N -F body=@file`.
+
+## Writing site content
+
+- Always capitalize **Deaf**, for example "Deaf and hard of hearing". Never
+  write lowercase "deaf".
+- Write every internal link with the `relative_url` filter:
+  `{{ "/path/" | relative_url }}`. Never hardcode the base URL or use a bare
+  root-relative path, and never put the base URL inside the filter's argument.
 
 ## Verifying accessibility
 
