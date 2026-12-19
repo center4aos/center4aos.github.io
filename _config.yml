@@ -8,6 +8,11 @@ baseurl: ""
 url: "https://caos.org"
 repo: center4aos/center4aos.github.io
 github_username: center4aos
+
+# Keep the small square link-preview card. jekyll-seo-tag would otherwise
+# switch to summary_large_image whenever a page has an image.
+twitter:
+  card: summary
 issue_template: page-issue.md
 
 theme: minima
@@ -38,6 +43,14 @@ collections:
     output: false
 
 defaults:
+  # Link-preview image (og:image / twitter:image) for every page. A page can
+  # set its own `image:` to override it.
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/caos-preview.png
+        alt: "CAOS logo: a Vitruvian figure inscribed in a large black letter C."
   - scope:
       type: posts
     values:
