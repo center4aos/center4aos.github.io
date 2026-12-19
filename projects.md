@@ -1,6 +1,7 @@
 ---
 layout: default
 title: CAOS Projects
+nav_title: Projects
 permalink: /projects/
 description: CAOS Partners and Allies
 ---

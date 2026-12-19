@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Resources
+title: CAOS Resources
+nav_title: Resources
 permalink: /resources/
 description: A curated collection of open-source accessibility resources.
 ---

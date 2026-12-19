@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Accessibility Statement
+title: CAOS Accessibility Statement
 permalink: /accessibility-statement/
 description: CAOS is committed to accessibility.
 ---

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Contact CAOS
+nav_title: Contact
 permalink: /contact/
 description: Get in touch and get involved.
 initial_focus: title

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Calendar
+title: CAOS Calendar
 permalink: /calendar/
 description: Upcoming CAOS events.
 ---
