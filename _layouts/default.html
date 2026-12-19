@@ -16,9 +16,19 @@
       <meta name="description" content="{{ site.description | escape }}">
       <meta property="og:title" content="{{ resolved_title | escape }}">
       <meta property="og:description" content="{{ site.description | escape }}">
+      {% if page.image.path %}
+        <meta property="og:image" content="{{ page.image.path | absolute_url }}">
+        <meta property="og:image:alt" content="{{ page.image.alt | escape }}">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="{{ page.image.path | absolute_url }}">
+        <meta name="twitter:image:alt" content="{{ page.image.alt | escape }}">
+      {% endif %}
     {% else %}
       {% seo %}
     {% endif %}
+    <link rel="icon" href="{{ "/favicon.ico" | relative_url }}" sizes="48x48">
+    <link rel="icon" href="{{ "/assets/images/favicon.svg" | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ "/assets/images/apple-touch-icon.png" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/accessibility.css" | relative_url }}">
     <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ "/atom.xml" | relative_url }}">
   </head>
