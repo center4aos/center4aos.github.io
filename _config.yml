@@ -76,6 +76,13 @@ plugins:
   - jekyll-titles-from-headings
   - jekyll-redirect-from
 
+# Governance library documents get their title from their first heading. The
+# layout already prints that title as the H1, so remove the heading from the
+# body to avoid announcing the page name twice. Pages with a front-matter
+# title are unaffected.
+titles_from_headings:
+  strip_title: true
+
 # Accessibility: ensure feed and sitemap are generated
 feed:
   path: atom.xml

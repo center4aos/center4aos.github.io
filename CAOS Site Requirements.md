@@ -380,6 +380,8 @@ Building a test page through this produced `<title>Bylaws | Center for Accessibi
 
 **Update (issue #67): page titles and menu labels.** A page title that would be unclear out of context includes "CAOS": About CAOS, CAOS Resources, CAOS Governance, CAOS Blog, CAOS Calendar, CAOS Accessibility Statement and CAOS Policy Library. The title is used for the H1, the tab, the link preview and the breadcrumbs. Menu labels never include "CAOS" (Home, About, Projects, Resources, Governance, Support, Contact). Each menu page whose title differs from its label sets `nav_title`.
 
+**Update (issue #73): governance documents' own heading.** Governance library documents take their title from their first heading through jekyll-titles-from-headings. The layout prints that title as the H1, so `_config.yml` sets `titles_from_headings: strip_title: true` to remove the document's own first heading from the body. Without it, each library page announced its H1 twice.
+
 **Update (issue #69): one page-level heading.** Pages follow the About page model. The layout's H1 is the only page-level heading, and the body never opens with an H2 that repeats or rewords it. Sections start at H2, with no skipped levels.
 
 No open questions remain for this section — H1 extraction (Kramdown-based, first-H1-wins) and directory-name humanization (capitalize only fully-lowercase words) are both decided above.
