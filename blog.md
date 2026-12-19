@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Blog
+title: CAOS Blog
 permalink: /blog/
 description: CAOS news, updates, and perspectives.
 ---

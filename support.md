@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Support CAOS
+nav_title: Support
 permalink: /support/
 description: Become a CAOS contributor.
 ---

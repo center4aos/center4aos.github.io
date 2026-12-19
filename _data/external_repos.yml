@@ -18,7 +18,7 @@ governance:
   path: governance/library
   repo: center4aos/governance
   ancestors:
-    - title: Governance
+    - title: CAOS Governance
       url: /governance/
-    - title: Policy Library
+    - title: CAOS Policy Library
       url: /governance/library/

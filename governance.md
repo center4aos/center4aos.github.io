@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Governance
+title: CAOS Governance
+nav_title: Governance
 permalink: /governance/
 description: CAOS structure, policies, and public documents.
 ---

@@ -378,6 +378,8 @@ Building a test page through this produced `<title>Bylaws | Center for Accessibi
 
 **Update (issue #68): no doubled site name.** jekyll-seo-tag always appends " | Center for Accessibility and Open Source" to the tab title, even when the page title already contains the site name. That gave tabs like "Bylaws of The Center for Accessibility and Open Source | Center for Accessibility and Open Source". The layout now checks `page.title contains site.title` (or `resolved_title` for untitled external-repo pages). When it does, the layout writes `<title>` itself with just the page title and calls `{% seo title=false %}`, which keeps every other tag. The home page title is "The Center for Accessibility and Open Source", so its tab and link-preview title are both that name.
 
+**Update (issue #67): page titles and menu labels.** A page title that would be unclear out of context includes "CAOS": About CAOS, CAOS Resources, CAOS Governance, CAOS Blog, CAOS Calendar, CAOS Accessibility Statement and CAOS Policy Library. The title is used for the H1, the tab, the link preview and the breadcrumbs. Menu labels never include "CAOS" (Home, About, Projects, Resources, Governance, Support, Contact). Each menu page whose title differs from its label sets `nav_title`.
+
 No open questions remain for this section — H1 extraction (Kramdown-based, first-H1-wins) and directory-name humanization (capitalize only fully-lowercase words) are both decided above.
 
 ---

@@ -55,13 +55,13 @@ defaults:
       type: posts
     values:
       ancestors:
-        - title: Blog
+        - title: CAOS Blog
           url: /blog/
   - scope:
       type: events
     values:
       ancestors:
-        - title: Calendar
+        - title: CAOS Calendar
           url: /calendar/
   - scope:
       path: "governance/library"

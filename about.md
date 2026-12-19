@@ -1,6 +1,7 @@
 ---
 layout: default
-title: About
+title: About CAOS
+nav_title: About
 permalink: /about/
 description: The CAOS mission and team.
 ---
