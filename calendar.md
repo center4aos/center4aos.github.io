@@ -5,8 +5,6 @@ permalink: /calendar/
 description: Upcoming CAOS events.
 ---
 
-## Calendar
-
 {% assign upcoming = site.events | where_exp: "event", "event.date >= site.time" | sort: "date" %}
 
 {% if upcoming.size > 0 %}

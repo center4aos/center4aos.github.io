@@ -6,15 +6,13 @@ permalink: /resources/
 description: A curated collection of open-source accessibility resources.
 ---
 
-## Resources
-
 CAOS helps open-source communities learn about disability and accessibility so they can make their projects and communities more welcoming and usable. We also facilitate a global network connecting open-source and disability communities.
 
 Below is a curated, growing list of resources to support that work.
 
 ---
 
-### Accessibility Standards and Guidelines
+## Accessibility Standards and Guidelines
 
 - [The Open Source Accessibility Framework](https://github.com/open-source-accessibility/Open-Source-Accessibility-Framework) — Turns open-source accessibility goals into public, trackable progress, providing phased actions for improving documentation, workflows, testing, and community practices without requiring projects to solve everything at once.
 - [Accessibility Best Practices for Your Project](https://opensource.guide/accessibility-best-practices-for-your-project/) — A guide for open-source maintainers from GitHub's Open Source Guides, covering accessibility statements, accessible documentation, and building accessibility into issue templates, pull request checklists, and testing.
@@ -26,7 +24,7 @@ Below is a curated, growing list of resources to support that work.
 
 ---
 
-### Open-Source Assistive Technologies
+## Open-Source Assistive Technologies
 
 - [NVDA](https://github.com/nvaccess/nvda) — A free, open-source screen reader for Windows used by blind and low-vision people around the world, created and maintained by a global community of blind developers under the Australian nonprofit NV Access.
 - [Liblouis](https://github.com/liblouis/liblouis) — An open-source braille translator and back-translator supporting many languages and braille codes, used by NVDA and many other screen readers and braille tools; originally written by blind programmer John Boyer.
@@ -37,14 +35,14 @@ Below is a curated, growing list of resources to support that work.
 
 ---
 
-### Disability and Technology Communities
+## Disability and Technology Communities
 
 - [GOAT (Grassroots Open Assistive Tech)](https://www.openassistivetech.org/) — A Bay Area community that documents, preserves, and freely shares assistive technology designs, and runs DIY repair and maintenance labs empowering disabled people to build, hack, and maintain the tools that keep them mobile and independent.
 - [Inclusive Design Research Centre (IDRC)](https://idrc.ocadu.ca/) — A research center at OCAD University in Toronto that co-designs open-source tools and resources with people who have lived experience of disability.
 
 ---
 
-### Learning and Training
+## Learning and Training
 
 - [Teach Access Curriculum Repository](https://www.teachaccess.org/curriculum-repository/) — More than 300 openly licensed teaching materials on accessibility and disability, including syllabi, assignments, slides, and case studies from faculty in computer science, design, engineering, and related fields.
 - [Teach Access Tutorial](https://teachaccess.github.io/tutorial/) — A free, hands-on introduction to accessibility for developers and designers, with code samples and exercises.

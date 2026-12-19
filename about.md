@@ -6,25 +6,23 @@ permalink: /about/
 description: The CAOS mission and team.
 ---
 
-## About CAOS
-
 The Center for Accessibility and Open Source is a disability-led open-source organization, with the accessibility of open source being its single mission.
 
 ---
 
-### Vision
+## Vision
 
 A world where open source drives disability equity.
 
 ---
 
-### Mission Statement
+## Mission Statement
 
 With the goal of expanding opportunities and inclusion for people with disabilities globally, the Center for Accessibility and Open Source supports the creation of accessible open-source projects through explicit disability inclusion in mainstream open-source communities. We are equally committed to supporting the visibility and sustainability of communities developing open-source assistive technologies.
 
 ---
 
-### Our Story
+## Our Story
 
 CAOS was founded by Dr. Joshua A. Miele, whose work at the intersection of blindness, technology, and open source led to the recognition that no organization existed to champion accessibility as a first-class value in the open-source world. CAOS is based in the San Francisco Bay Area and built on a global community of contributors and collaborators.
 
@@ -33,7 +31,7 @@ CAOS was founded by Dr. Joshua A. Miele, whose work at the intersection of blind
 
 ---
 
-### Officers and Board Members
+## Officers and Board Members
 
 {% assign leaders = site.leadership | sort: "path" %}
 {% for leader in leaders %}
@@ -42,7 +40,7 @@ CAOS was founded by Dr. Joshua A. Miele, whose work at the intersection of blind
 
 ---
 
-### Advisory Board
+## Advisory Board
 
 CAOS is building an advisory board that broadly includes disability and open-source stakeholders across all demographics and identities. Advisory board members provide strategic counsel and help connect CAOS with the broader community.
 

@@ -235,6 +235,8 @@ h1 { font-size: 2rem; }
 .post-title { color: $caos-dark-azure; }
 h2 { font-size: 1.6rem; margin-top: 2rem; }
 h3 { font-size: 1.25rem; margin-top: 1.5rem; }
+// Blog list post titles are H2s for structure but keep their former H3 size.
+.post-list h2 { font-size: 1.25rem; margin-top: 1.5rem; }
 
 // Links: underline always visible (don't rely on color alone).
 // Dark Azure: the theme's default blue is only 4.1:1 on the background.

@@ -1,11 +1,9 @@
 ---
 layout: default
-title: Thank You
+title: Thank You for Contacting CAOS
 permalink: /contact/thanks/
 description: Your message has been received.
 ---
-
-## Thank You for Contacting CAOS
 
 Thank you for contacting CAOS. We appreciate your interest and will respond as quickly as possible.
 

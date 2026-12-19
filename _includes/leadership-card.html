@@ -11,7 +11,7 @@
   {% assign photo_alt = "CAOS generic image" %}
 {% endif %}
 <div class="leadership-card">
-  <h4>{{ name_html }}, {{ include.leader.role }}</h4>
+  <h3>{{ name_html }}, {{ include.leader.role }}</h3>
   <div class="leadership-card-body">
     <img src="{{ "/leadership/" | append: photo_stem | append: ".jpg" | relative_url }}"
          alt="{{ photo_alt }}" class="leadership-photo">
