@@ -12,7 +12,11 @@
       {% assign resolved_title = site.data.external_repo_pages[page.external_repo].flat[relative_path] | default: site.title %}
     {% endif %}
     {% if page.external_repo and page.title == nil %}
-      <title>{{ resolved_title | escape }} | {{ site.title | escape }}</title>
+      {% if resolved_title contains site.title %}
+        <title>{{ resolved_title | escape }}</title>
+      {% else %}
+        <title>{{ resolved_title | escape }} | {{ site.title | escape }}</title>
+      {% endif %}
       <meta name="description" content="{{ site.description | escape }}">
       <meta property="og:title" content="{{ resolved_title | escape }}">
       <meta property="og:description" content="{{ site.description | escape }}">
@@ -23,6 +27,10 @@
         <meta name="twitter:image" content="{{ page.image.path | absolute_url }}">
         <meta name="twitter:image:alt" content="{{ page.image.alt | escape }}">
       {% endif %}
+    {% elsif page.title contains site.title %}
+      {% comment %} The title already names the site, so don't append it again. {% endcomment %}
+      <title>{{ page.title | escape }}</title>
+      {% seo title=false %}
     {% else %}
       {% seo %}
     {% endif %}

@@ -376,6 +376,8 @@ called from the index page itself, right after the H2, with `{% include external
 ```
 Building a test page through this produced `<title>Bylaws | Center for Accessibility and Open Source</title>` correctly, with no `title:` frontmatter anywhere in the source file. An ordinary page (`about.md`) built alongside it was unaffected, still producing the full normal `{% seo %}` output (canonical URL, Twitter card, `og:locale`, etc.) — confirming no regression to any existing page.
 
+**Update (issue #68): no doubled site name.** jekyll-seo-tag always appends " | Center for Accessibility and Open Source" to the tab title, even when the page title already contains the site name. That gave tabs like "Bylaws of The Center for Accessibility and Open Source | Center for Accessibility and Open Source". The layout now checks `page.title contains site.title` (or `resolved_title` for untitled external-repo pages). When it does, the layout writes `<title>` itself with just the page title and calls `{% seo title=false %}`, which keeps every other tag. The home page title is "The Center for Accessibility and Open Source", so its tab and link-preview title are both that name.
+
 No open questions remain for this section — H1 extraction (Kramdown-based, first-H1-wins) and directory-name humanization (capitalize only fully-lowercase words) are both decided above.
 
 ---
