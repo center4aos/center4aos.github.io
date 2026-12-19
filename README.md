@@ -23,6 +23,7 @@ CAOS is a California 501(c)(3) nonprofit — the first organization to make the 
 | `_layouts/default.html` | Base page template (skip link, nav, breadcrumbs, footer, focus management, external link handling; supplies titles for Policy Library documents) |
 | `_layouts/page.html` | Minimal layout used by Policy Library documents |
 | `_layouts/event.html` | Event detail page template |
+| `_layouts/post.html` | Blog post template: date and author under the page H1 (replaces the theme's post layout, which added a second H1) |
 | `_includes/header.html` | Skip-to-main link, site title, nav with aria-current |
 | `_includes/footer.html` | Accessibility statement, contact, donate, "Suggest a change" / "Send a suggestion" feedback links, license |
 | `_includes/breadcrumbs.html` | Breadcrumbs built from the `ancestors` list (set per page, or by `_config.yml` defaults) |

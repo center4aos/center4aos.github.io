@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% comment %}
+  Overrides minima's post layout, which adds its own H1 inside the default
+  layout's H1 (issue #75). The default layout's H1 is the post title, so this
+  layout adds only the date and author, then the post itself. The byline
+  uses body text, not minima's grey .post-meta, which fails WCAG AA contrast.
+{% endcomment %}
+<p class="post-byline">
+  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+  {%- if page.author %} · {{ page.author }}{% endif %}
+</p>
+
+{{ content }}

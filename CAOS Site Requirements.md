@@ -103,7 +103,7 @@
 ## Technical Implementation Notes
 
 - **Internal links:** Always use `{{ "/path/" | relative_url }}` — never hardcode `/caostest/` or bare root-relative paths, so links survive migration to domain root.
-- **Blog:** `_posts/YYYY-MM-DD-title.md` with `layout: post`
+- **Blog:** `_posts/YYYY-MM-DD-title.md` with `layout: post`. The site's own `_layouts/post.html` replaces minima's, which added a second H1 (issue #75). It shows only the date and author under the default layout's H1.
 - **Events:** `_events/YYYY-MM-DD-title.md` with `layout: event`; past events drop off calendar automatically on each build
 - **Forms:** contact form posts to Formspree; newsletter signup posts to Buttondown, with custom confirmation pages (`subscribe-confirm.md`, `subscribe-thanks.md`)
 - **GitHub Pages:** Legacy build from `main` / root, served at https://caos.org/ as the organization site (`center4aos.github.io`); `baseurl: ""`, with a `CNAME` file. Previously `baseurl: /caostest`
