@@ -1,6 +1,6 @@
 ---
 layout: default
-title: CAOS Home
+title: The Center for Accessibility and Open Source
 nav_title: Home
 heading: Welcome to the Center for Accessibility and Open Source
 permalink: /
