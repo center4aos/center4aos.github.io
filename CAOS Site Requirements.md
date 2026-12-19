@@ -380,6 +380,8 @@ Building a test page through this produced `<title>Bylaws | Center for Accessibi
 
 **Update (issue #67): page titles and menu labels.** A page title that would be unclear out of context includes "CAOS": About CAOS, CAOS Resources, CAOS Governance, CAOS Blog, CAOS Calendar, CAOS Accessibility Statement and CAOS Policy Library. The title is used for the H1, the tab, the link preview and the breadcrumbs. Menu labels never include "CAOS" (Home, About, Projects, Resources, Governance, Support, Contact). Each menu page whose title differs from its label sets `nav_title`.
 
+**Update (issue #69): one page-level heading.** Pages follow the About page model. The layout's H1 is the only page-level heading, and the body never opens with an H2 that repeats or rewords it. Sections start at H2, with no skipped levels.
+
 No open questions remain for this section — H1 extraction (Kramdown-based, first-H1-wins) and directory-name humanization (capitalize only fully-lowercase words) are both decided above.
 
 ---
@@ -596,7 +598,7 @@ Officers and board members (About CAOS page) each need a headshot, an image desc
   {% assign photo_alt = "CAOS generic image" %}
 {% endif %}
 <div class="leadership-card">
-  <h4>{{ name_html }}, {{ include.leader.role }}</h4>
+  <h3>{{ name_html }}, {{ include.leader.role }}</h3>
   <div class="leadership-card-body">
     <img src="{{ "/leadership/" | append: photo_stem | append: ".jpg" | relative_url }}"
          alt="{{ photo_alt }}" class="leadership-photo">

@@ -10,6 +10,4 @@ redirect_from:
 - "/governance/library/policies/"
 ---
 
-## Policy Library
-
-{% include external-repo-listing.html nodes=site.data.external_repo_pages.governance.tree level=3 %}
+{% include external-repo-listing.html nodes=site.data.external_repo_pages.governance.tree level=2 %}

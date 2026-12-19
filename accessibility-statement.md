@@ -5,15 +5,13 @@ permalink: /accessibility-statement/
 description: CAOS is committed to accessibility.
 ---
 
-## Accessibility Statement
-
 The Center for Accessibility and Open Source is committed to ensuring this website is accessible to all people, including those who use assistive technologies such as screen readers, alternative keyboards, and voice controls.
 
-### Our standards
+## Our standards
 
 We aim to conform to the [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/) at Level AA. Accessibility is not a checkbox for us — it is central to our mission.
 
-### What we do
+## What we do
 
 - Use semantic HTML with proper heading structure and landmark regions.
 - Provide visible focus indicators for keyboard navigation.
@@ -22,11 +20,11 @@ We aim to conform to the [Web Content Accessibility Guidelines (WCAG) 2.1](https
 - Provide text alternatives for images.
 - Support system-level light and dark mode preferences.
 
-### Known issues
+## Known issues
 
 We are continuously working to improve the site. If you find a barrier, please [contact us]({{ "/contact/" | relative_url }}) — we take accessibility reports seriously and will address them promptly.
 
-### Feedback
+## Feedback
 
 If you have trouble accessing any part of this site, please email [info@caos.org](mailto:info@caos.org) or use our [contact form]({{ "/contact/" | relative_url }}). Tell us what page you were on and what the issue was, and we will get back to you as soon as possible.
 

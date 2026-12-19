@@ -6,15 +6,13 @@ permalink: /support/
 description: Become a CAOS contributor.
 ---
 
-## Support CAOS
-
 CAOS is a nonprofit primarily funded by generous donations from individuals and organizations who believe in the importance of accessible open source. Please join us in making the world more accessible.
 
 ---
 
-### Ways to Give
+## Ways to Give
 
-#### PayPal
+### PayPal
 
 <div id="donate-button-container">
 <div id="donate-button"></div>
@@ -32,19 +30,19 @@ title:'PayPal - The safer, easier way to pay online!',
 </script>
 </div>
 
-#### Venmo
+### Venmo
 
 [@CAOS-org](https://www.venmo.com/u/CAOS-org)
 
-#### Benevity
+### Benevity
 If your employer matches donations through Benevity, you can direct your gift to CAOS. In your company's giving portal, search for **Center for Accessibility and Open Source** or our EIN, **39-2978169**. You can also view [our Benevity cause profile](https://causes.benevity.org/causes/840-392978169).
 
-#### Planned Giving
+### Planned Giving
 If you would like to include CAOS in your estate plans, you may use the following sample language:
 
 > *"I give and bequeath to the Center for Accessibility and Open Source, a California nonprofit corporation, [dollar amount / percentage] of my estate to be used for its general charitable purposes."*
 
-#### Check
+### Check
 Make checks payable to **Center for Accessibility and Open Source** and mail to:
 
 *Center for Accessibility and Open Source  
@@ -53,7 +51,7 @@ Berkeley, CA 94710*
 
 ---
 
-### Contact Our Giving Team
+## Contact Our Giving Team
 
 To discuss how you'd like to contribute, or for questions about major gifts:
 
@@ -61,7 +59,7 @@ To discuss how you'd like to contribute, or for questions about major gifts:
 
 ---
 
-### Legal Information
+## Legal Information
 
 - **Organization name:** Center for Accessibility and Open Source
 - **EIN:** 39-2978169
