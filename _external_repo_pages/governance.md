@@ -7,6 +7,7 @@ ancestors:
 - title: CAOS Governance
   url: "/governance/"
 redirect_from:
+- "/governance/library/committees/"
 - "/governance/library/policies/"
 ---
 
