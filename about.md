@@ -42,7 +42,4 @@ CAOS was founded by Dr. Joshua A. Miele, whose work at the intersection of blind
 
 ## Advisory Board
 
-CAOS is building an advisory board that broadly includes disability and open-source stakeholders across all demographics and identities. Advisory board members provide strategic counsel and help connect CAOS with the broader community.
-
-<!-- TODO: List advisory board members as confirmed -->
-To inquire about joining the CAOS Advisory Board, [contact us]({{ "/contact/" | relative_url }}).
+The CAOS Advisory Board is a group of volunteers from disability and open-source communities across all demographics and identities. Advisors provide strategic counsel and help connect CAOS with their communities. Learn more about the advisors and how to join on the [CAOS Advisory Board]({{ "/advisory-board/" | relative_url }}) page.

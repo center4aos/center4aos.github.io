@@ -28,6 +28,12 @@ We believe accountability to our community requires openness. Our governing docu
 
 ---
 
+## Advisory Board
+
+The [CAOS Advisory Board]({{ "/advisory-board/" | relative_url }}) is a group of volunteers who provide strategic counsel and help connect CAOS to their communities.
+
+---
+
 ## Board Meetings
 
 CAOS board meetings are held on a regular schedule and are open to the public except where the board votes to make a specific portion confidential. All board minutes are made available to the public once accepted by the board.
