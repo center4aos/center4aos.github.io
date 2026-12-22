@@ -336,3 +336,15 @@ blockquote {
 .footer-col-wrapper {
   color: $text-color;
 }
+
+// === Advisory Board application form ===
+// Text fields use the full width of the content column, so answers wrap at a
+// readable line length instead of the browser's 20-character default.
+#apply-form input[type="text"],
+#apply-form input[type="email"],
+#apply-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  font: inherit;
+}
