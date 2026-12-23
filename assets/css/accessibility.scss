@@ -143,8 +143,12 @@ body {
 
 // Narrow screens and high zoom: menu goes above the content, items wrap in rows
 @media (max-width: 48em) {
+  // The explicit width keeps wide content, such as a form menu, from
+  // stretching the page past the edge of the screen.
   .site-body {
     display: block;
+    box-sizing: border-box;
+    width: 100%;
   }
 
   .site-nav {
@@ -337,14 +341,77 @@ blockquote {
   color: $text-color;
 }
 
+// === Forms ===
+// Browsers' default borders vary, and are hard to see in Safari (issue #80), so
+// every form gets the same clear edges, text size and touch height. These are
+// real borders, not shadows, because Windows High Contrast removes shadows.
+// Heights are minimums, so enlarged text is never cut off.
+.page-content form {
+  input[type="text"],
+  input[type="email"],
+  select,
+  textarea,
+  button {
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 2.75rem; // 44px
+    margin: 0.25rem 0;
+    padding: 0.5rem 0.75rem;
+    border: 2px solid $caos-dark-azure;
+    border-radius: 4px;
+    background-color: #fff;
+    color: $text-color;
+    font: inherit;
+    line-height: 1.4;
+  }
+
+  // A native menu with its own arrow, because appearance: none removes the
+  // browser's. The list that opens is still the browser's.
+  select {
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23004D86' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 0.9rem auto;
+    white-space: normal; // lets a long topic wrap on narrow screens
+    text-overflow: ellipsis;
+  }
+
+  button {
+    padding: 0.5rem 1.25rem;
+    background-color: $caos-pastel-azure;
+    color: $caos-dark-azure;
+    font-weight: bold;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+      background-color: #fff;
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+  }
+}
+
+// Windows High Contrast: use the browser's own menu arrow, which follows the
+// user's colors. Ours would not.
+@media (forced-colors: active) {
+  .page-content form select {
+    -webkit-appearance: auto;
+    appearance: auto;
+    background-image: none;
+  }
+}
+
 // === Advisory Board application form ===
 // Text fields use the full width of the content column, so answers wrap at a
 // readable line length instead of the browser's 20-character default.
 #apply-form input[type="text"],
 #apply-form input[type="email"],
 #apply-form textarea {
-  box-sizing: border-box;
   width: 100%;
-  max-width: 100%;
-  font: inherit;
 }
