@@ -33,13 +33,12 @@ We welcome your questions, ideas, and contributions. Fill out the form below or 
     <label for="contact-topic">Topic <span aria-hidden="true">*</span></label>
     <select id="contact-topic" name="topic" required data-fs-field>
       <option value="">— Please select —</option>
-      <option value="accessibility-advice">Seeking advice on open-source accessibility</option>
-      <option value="partnership">Partnership proposal</option>
-      <option value="support">Seeking support</option>
-      <option value="media">Media inquiry</option>
-      <option value="advisory-board">Advisory Board</option>
+      <option value="partnership">Partnership inquiry</option>
+      <option value="advisory">Advisory Board inquiry</option>
+      <option value="project">Help with an open-source project</option>
+      <option value="issue">Website issue or suggestion</option>
       <option value="donation">Donation</option>
-      <option value="website-feedback">Website feedback or issue report</option>
+      <option value="other">Something else</option>
     </select>
     <span data-fs-error="topic"></span>
   </div>
@@ -83,7 +82,7 @@ We welcome your questions, ideas, and contributions. Fill out the form below or 
     var context = params.get('context');
     if (context) {
       document.getElementById('contact-page-context').value = context;
-      document.getElementById('contact-topic').value = 'website-feedback';
+      document.getElementById('contact-topic').value = 'issue';
     }
   });
 </script>
