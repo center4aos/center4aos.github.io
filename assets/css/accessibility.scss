@@ -379,7 +379,19 @@ blockquote {
     text-overflow: ellipsis;
   }
 
+  // Top alignment removes the stray gap browsers leave under a text area.
+  textarea {
+    vertical-align: top;
+  }
+
+  // Matches the fields' bottom margin, so the space above a button is the same
+  // whether a field or a hint comes before it.
+  .field-hint {
+    margin-bottom: 0.25rem;
+  }
+
   button {
+    margin: 1rem 0; // also keeps a button clear of a divider line below it
     padding: 0.5rem 1.25rem;
     background-color: $caos-pastel-azure;
     color: $caos-dark-azure;
