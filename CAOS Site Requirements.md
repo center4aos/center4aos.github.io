@@ -75,7 +75,7 @@
 
 - ✅ Page structure and framing text
 - ✅ Contact form fields: name, email, subject, topic dropdown, message body
-  - Topics: Seeking advice, Partnership proposal, Seeking support, Media inquiry, Advisory Board, Donation
+  - Topics: Partnership inquiry, Advisory Board inquiry, Help with an open-source project, Website issue or suggestion, Donation, Something else
 - ✅ Contact form backend configured
 - ✅ Newsletter signup embed on contact page
 - ✅ Newsletter signup backend (Buttondown), confirmed working end to end
@@ -509,7 +509,7 @@ Per the Site Map and Governance page-structure updates above, these two pages ha
 - **Repo source:** Driven by the `_data/external_repos.yml` registry above — `page.external_repo` is looked up, falling back to `site.repo` for ordinary site pages.
 - **Filename accuracy:** The referenced filename in the issue body has the registry's mount `path` prefix stripped before use, so it names a file that actually exists in the *target* repo rather than a caostest-only mount path (e.g. `conflict-of-interest-policy.md`, not `governance/library/conflict-of-interest-policy.md`). This also means the generated listing/index page itself (which never carries `external_repo` — see "External Repo Page Index & Titles") always reports its true caostest path and opens its issue against caostest, which is correct since that page is caostest's own code.
 - **Automatic template pickup:** The link deliberately omits a `template=` query param. Instead of us tracking a specific template filename per repo (which would go stale the moment that repo's maintainers rename or add a template), the link points at plain `.../issues/new` with `title=`/`body=` params. GitHub itself then applies whatever templates actually exist in the target repo at click-time: opens the single template directly if there's exactly one, shows its own template chooser if there are several, or a blank form if there are none — so it "automatically pulls from any issue templates the repo contains" without our config needing to know their names.
-- **Non-GitHub fallback — copy finalized:** Two short lines, each a static lead-in question followed by its own link, rather than one link carrying all the text: "Got a GitHub account? **Suggest a change**" and "No GitHub account? **Send a suggestion**." Only the bolded words are inside the `<a>` tag; the questions are plain static text, keeping each line short despite there being two of them. The second link points to `/contact/?context=...` with the same page/repo reference URL-encoded; the contact page reads that query param on load, populates a new hidden form field (`page_context`), and pre-selects a new contact-form topic option, **"Website feedback or issue report,"** added to the existing dropdown in `contact.md`.
+- **Non-GitHub fallback — copy finalized:** Two short lines, each a static lead-in question followed by its own link, rather than one link carrying all the text: "Got a GitHub account? **Suggest a change**" and "No GitHub account? **Send a suggestion**." Only the bolded words are inside the `<a>` tag; the questions are plain static text, keeping each line short despite there being two of them. The second link points to `/contact/?context=...` with the same page/repo reference URL-encoded; the contact page reads that query param on load, populates a new hidden form field (`page_context`), and pre-selects a new contact-form topic option, **"Website issue or suggestion,"** added to the existing dropdown in `contact.md`.
 
 ### Implementation
 
@@ -535,12 +535,12 @@ var params = new URLSearchParams(window.location.search);
 var context = params.get('context');
 if (context) {
   document.getElementById('contact-page-context').value = context;
-  document.getElementById('contact-topic').value = 'website-feedback';
+  document.getElementById('contact-topic').value = 'issue';
 }
 ```
 and a new topic option in `<select id="contact-topic">`:
 ```html
-<option value="website-feedback">Website feedback or issue report</option>
+<option value="issue">Website issue or suggestion</option>
 ```
 
 ### Issue templates are each repo's own concern
