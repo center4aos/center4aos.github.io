@@ -379,15 +379,23 @@ blockquote {
     text-overflow: ellipsis;
   }
 
-  // Top alignment removes the stray gap browsers leave under a text area.
+  // Labels go above their fields, so every field starts at the left edge.
+  label {
+    display: block;
+  }
+
+  // Full width gives answers a readable line length. Top alignment removes the
+  // stray gap browsers leave under a text area.
   textarea {
+    width: 100%;
     vertical-align: top;
   }
 
-  // Matches the fields' bottom margin, so the space above a button is the same
+  // No margin, because a line of text already has blank space below its
+  // letters. This keeps the visible space above a button about the same
   // whether a field or a hint comes before it.
   .field-hint {
-    margin-bottom: 0.25rem;
+    margin-bottom: 0;
   }
 
   button {
@@ -423,7 +431,6 @@ blockquote {
 // Text fields use the full width of the content column, so answers wrap at a
 // readable line length instead of the browser's 20-character default.
 #apply-form input[type="text"],
-#apply-form input[type="email"],
-#apply-form textarea {
+#apply-form input[type="email"] {
   width: 100%;
 }
